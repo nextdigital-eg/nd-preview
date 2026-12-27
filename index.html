@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>معاينة التصميم — نسختين</title>
+<style>
+:root{
+  --cream:#f7f2e8;
+  --card:#ffffff;
+  --ink:#1c1a17;
+  --muted:#6f665a;
+  --accent:#1f6b4f;
+  --num:#a35a24;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font:17px/1.7 system-ui,-apple-system,"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif}
+.page{max-width:1080px;margin:0 auto;padding:0 20px 90px}
+header.bar{padding:22px 0 0}
+.brand{font-weight:800;font-size:15px;letter-spacing:.2px}
+.brand a{color:var(--ink);text-decoration:none}
+
+/* الهيرو: بلوك واحد — عنوان + سطر + ٣ شرائح أرقام */
+.hero{padding:54px 0 0}
+.hero h1{font-size:44px;line-height:1.25;margin:0 0 16px;letter-spacing:-.6px;max-width:820px}
+.hero p.lead{margin:0 0 26px;color:var(--muted);font-size:18px;max-width:640px}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 30px}
+.chip{background:var(--card);border-radius:14px;padding:14px 22px;min-width:150px}
+.chip b{display:block;color:var(--num);font-size:26px;font-weight:800;line-height:1.1}
+.chip span{font-size:13px;color:var(--muted)}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+  font-weight:700;font-size:16px;padding:15px 30px;border-radius:14px}
+
+/* الأقسام: عنوان + صف كروت بس */
+section.sec{margin-top:58px}
+section.sec h2{font-size:26px;margin:0 0 20px;letter-spacing:-.3px}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.cards,.cards.three{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.cards,.cards.three,.cards.two{grid-template-columns:1fr}
+  .hero h1{font-size:32px}.chip{min-width:0;flex:1}}
+.card{background:var(--card);border-radius:16px;padding:22px 20px;display:flex;flex-direction:column;gap:6px}
+.card .n{color:var(--num);font-weight:800;font-size:20px;line-height:1.1}
+.card .t{font-weight:700;font-size:16.5px}
+.card .d{color:var(--muted);font-size:14px;line-height:1.6}
+footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
+.note{color:var(--muted);font-size:13.5px;margin:14px 0 0}
+
+.wrap{max-width:720px;margin:0 auto;padding:60px 20px}
+.wrap h1{font-size:34px;margin:0 0 10px}
+.wrap p{color:var(--muted);margin:0 0 28px}
+.link{display:block;background:var(--card);border-radius:16px;padding:20px 22px;margin-bottom:14px;text-decoration:none;color:var(--ink)}
+.link b{display:block;font-size:18px}
+.link span{color:var(--muted);font-size:14px}
+</style></head><body><div class="wrap">
+<h1>معاينة التصميم</h1>
+<p>نسختين بالقواعد الخمسة — من غير أي تغيير على الصفحات اللايف.</p>
+<a class="link" href="follow.html"><b>رسائل المتابعة</b><span>٧ مراحل · ٣ نبرات · ٧ رسائل</span></a>
+<a class="link" href="daftar.html"><b>دفتر</b><span>حضور · فلوس · تقارير · باقات</span></a>
+</div></body></html>
