@@ -52,6 +52,29 @@ section.sec h2{font-size:26px;margin:0 0 20px;letter-spacing:-.3px;text-align:ri
 .phone{background:var(--card);border-radius:26px;padding:9px;box-shadow:0 14px 34px rgba(28,26,23,.10);border:1px solid rgba(28,26,23,.06)}
 .phone img{width:100%;display:block;border-radius:19px}
 @media (max-width:900px){.heroGrid{grid-template-columns:1fr;gap:26px}.phone{max-width:330px;margin:0 auto}}
+
+.priceRow{display:flex;align-items:baseline;gap:12px;margin:0 0 20px;flex-wrap:wrap}
+.priceRow b{font-size:34px;font-weight:800;letter-spacing:-.5px}
+.priceRow span{color:var(--muted);font-size:14px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.cta.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.faq .row{padding:18px 0;border-top:1px solid rgba(28,26,23,.10)}
+.faq .row:first-child{border-top:0;padding-top:0}
+.faq .q{font-weight:700;font-size:16.5px;margin:0 0 6px}
+.faq .a{color:var(--muted);font-size:15px;margin:0;line-height:1.65}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cmp .col{background:var(--card);border-radius:14px;padding:18px 20px}
+.cmp .col.b{border:1.5px solid var(--accent)}
+.cmp h3{margin:0 0 14px;font-size:16px}
+.cmp .col.b h3{color:var(--accent)}
+.cmp ul{margin:0;padding:0;list-style:none}
+.cmp li{font-size:14.5px;color:var(--muted);margin:0 0 12px;line-height:1.55}
+.cmp li:last-child{margin-bottom:0}
+.cmp .col.b li{color:var(--ink)}
+.finalCta{margin-top:58px;background:var(--card);border-radius:18px;padding:30px 26px}
+.finalCta h2{margin:0 0 8px}
+.finalCta p{color:var(--muted);margin:0 0 20px;font-size:15.5px}
+@media (max-width:560px){.cmp{grid-template-columns:1fr}.priceRow b{font-size:28px}}
 footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
 .note{color:var(--muted);font-size:13.5px;margin:14px 0 0}
 </style>
@@ -65,13 +88,14 @@ footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
       <h1>الأوردر بيضيع بعد ما العميل يقول «تمام»</h1>
       <p class="lead">٧ رسائل واتساب جاهزة لكل مرحلة في الأوردر، بنص متجرك واسم منتجك.</p>
       <div class="chips"><div class="chip"><b>٧</b><span>مراحل</span></div><div class="chip"><b>٣</b><span>نبرات</span></div><div class="chip"><b>٧</b><span>رسائل</span></div></div>
-      <a class="cta" href="https://nextdigital-eg.github.io/nd-follow/">جرّب الأداة</a>
+      <div class="priceRow"><b>750 ج.م</b><span>دفعة واحدة · مفيش اشتراك شهري</span></div>
+      <div class="ctas"><a class="cta" href="https://wa.me/201041665487?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D9%8A%D9%85%D9%88%20%D8%B1%D8%B3%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9">اطلب الديمو على واتساب</a><a class="cta alt" href="https://nextdigital-eg.github.io/nd-follow/#app">جرّب الأداة دلوقتي</a></div>
     </div>
     <div class="phone"><img src="shots/follow.png?v=5" alt="لقطة من التطبيق"></div>
    </div>
   </div>
-  <section class="sec"><h2>٧ مراحل</h2><div class="cards"><div class="card"><div class="n">1</div><div class="t">تأكيد الأوردر</div><div class="d">أول رسالة بعد الطلب</div></div><div class="card"><div class="n">2</div><div class="t">قبل الشحن</div><div class="d">تأكيد العنوان قبل ما الشحنة تخرج</div></div><div class="card"><div class="n">3</div><div class="t">يوم التسليم</div><div class="d">العميل يستقبل بدل ما يرفض</div></div><div class="card"><div class="n">4</div><div class="t">بعد التسليم بيوم</div><div class="d">تسأل قبل ما الزعل يبقى صامت</div></div><div class="card"><div class="n">5</div><div class="t">طلب تقييم</div><div class="d">بعد ٣ أيام، وانت مبسوط</div></div><div class="card"><div class="n">6</div><div class="t">عميل مش بيرد</div><div class="d">رسالة أخيرة تقفل الأوردر المعلّق</div></div><div class="card"><div class="n">7</div><div class="t">مرتجع أو استبدال</div><div class="d">المرتجع يتحول عميل فاضل</div></div></div></section><section class="sec"><h2>بتوفر عليك</h2><div class="cards"><div class="card"><div class="n">١</div><div class="t">شحنة راجعة</div><div class="d">عنوان غلط أو عميل مش موجود</div></div><div class="card"><div class="n">٢</div><div class="t">إلغاء</div><div class="d">قبل ما الأوردر يبدأ</div></div><div class="card"><div class="n">٣</div><div class="t">ريفيو وحش</div><div class="d">بعد أسبوع من السكوت</div></div><div class="card"><div class="n">٤</div><div class="t">أوردر معلّق</div><div class="d">قاعد ياكل في المخزون</div></div></div></section><section class="sec"><h2>لمين</h2><div class="cards"><div class="card"><div class="n">١</div><div class="t">أكل بيتي</div><div class="d">أوردرات واتساب بمواعيد</div></div><div class="card"><div class="n">٢</div><div class="t">ملابس</div><div class="d">مقاسات واستبدال</div></div><div class="card"><div class="n">٣</div><div class="t">إكسسوارات</div><div class="d">أوردرات صغيرة كتير</div></div><div class="card"><div class="n">٤</div><div class="t">مستحضرات</div><div class="d">عميل بيسأل وبيختفي</div></div></div></section>
-  <footer class="foot">معاينة تصميم — الصفحة اللايف زي ما هي. الرسائل قوالب، ومراجعتها على سياستك قبل الإرسال.</footer>
+  <section class="sec"><h2>٧ مراحل</h2><div class="cards"><div class="card"><div class="n">1</div><div class="t">تأكيد الأوردر</div><div class="d">أول رسالة بعد الطلب</div></div><div class="card"><div class="n">2</div><div class="t">قبل الشحن</div><div class="d">تأكيد العنوان قبل ما الشحنة تخرج</div></div><div class="card"><div class="n">3</div><div class="t">يوم التسليم</div><div class="d">العميل يستقبل بدل ما يرفض</div></div><div class="card"><div class="n">4</div><div class="t">بعد التسليم بيوم</div><div class="d">تسأل قبل ما الزعل يبقى صامت</div></div><div class="card"><div class="n">5</div><div class="t">طلب تقييم</div><div class="d">بعد ٣ أيام، وانت مبسوط</div></div><div class="card"><div class="n">6</div><div class="t">عميل مش بيرد</div><div class="d">رسالة أخيرة تقفل الأوردر المعلّق</div></div><div class="card"><div class="n">7</div><div class="t">مرتجع أو استبدال</div><div class="d">المرتجع يتحول عميل فاضل</div></div></div></section><section class="sec"><h2>إيه اللي بيوفر عليك</h2><div class="cards"><div class="card"><div class="n">١</div><div class="t">تأكيد الأوردر فورًا</div><div class="d">الإلغاء قبل ما يبدأ، والعميل يطمن</div></div><div class="card"><div class="n">٢</div><div class="t">رسالة قبل الشحن</div><div class="d">عنوان غلط أو عميل مش موجود = شحنة راجعة</div></div><div class="card"><div class="n">٣</div><div class="t">يوم التسليم</div><div class="d">العميل يعرف إن الشحنة جاية فيستقبل</div></div><div class="card"><div class="n">٤</div><div class="t">بعد التسليم بيوم</div><div class="d">السؤال بيمنع الريفيو الوحش بعد أسبوع</div></div><div class="card"><div class="n">٥</div><div class="t">طلب التقييم</div><div class="d">أقوى إعلان عندك، وأسهل وقت تطلبه</div></div><div class="card"><div class="n">٦</div><div class="t">عميل مش بيرد</div><div class="d">رسالة أخيرة تقفل الأوردر المعلّق</div></div><div class="card"><div class="n">٧</div><div class="t">مرتجع أو استبدال</div><div class="d">المرتجع اللي بيتحول استبدال بيفضل عميل</div></div></div></section><section class="sec"><h2>لمين</h2><div class="cards"><div class="card"><div class="n">١</div><div class="t">أكل بيتي</div><div class="d">أوردرات واتساب بمواعيد</div></div><div class="card"><div class="n">٢</div><div class="t">ملابس</div><div class="d">مقاسات واستبدال</div></div><div class="card"><div class="n">٣</div><div class="t">إكسسوارات</div><div class="d">أوردرات صغيرة كتير</div></div><div class="card"><div class="n">٤</div><div class="t">مستحضرات</div><div class="d">عميل بيسأل وبيختفي</div></div></div></section><section class="sec faq"><h2>أسئلة بتتكرر</h2><div class="row"><p class="q">الرسائل بتبعت لوحدها؟</p><p class="a">لأ. انت بتنسخها وتبعتها من رقم متجرك على واتساب. مفيش ربط بحسابك ولا أتمتة.</p></div><div class="row"><p class="q">بتشتغل على إيه؟</p><p class="a">على الموبايل أو اللابتوب من المتصفح. مفيش تحميل ولا حساب، والبيانات بتفضل على جهازك.</p></div><div class="row"><p class="q">نفس الرسايل لكل الأنشطة؟</p><p class="a">الرسائل مبنية على مراحل الأوردر نفسها، وانت بتغيّر المنتج ومدة التوصيل وطريقة الشحن والاستبدال، والصياغة بتتغير معاها.</p></div><div class="row"><p class="q">بتاخد وقت قد إيه؟</p><p class="a">دقيقة واحدة تملأ الخانات، وبعدها كل رسالة بتتنسخ بضغطة.</p></div><div class="row"><p class="q">السعر ليه دفعة واحدة؟</p><p class="a">مفيش اشتراك شهري ومفيش تجديد. تدفع مرة وتستخدم على طول.</p></div></section><section class="finalCta"><h2>ابدأ بأول ٧ رسائل النهاردة</h2><p>ابعتلنا على واتساب ونجهزلك النسخة على بيانات متجرك.</p><div class="ctas"><a class="cta" href="https://wa.me/201041665487?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D9%8A%D9%85%D9%88%20%D8%B1%D8%B3%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9">اطلب الديمو على واتساب</a><a class="cta alt" href="https://nextdigital-eg.github.io/nd-follow/#app">جرّب الأداة دلوقتي</a></div></section>
+  <footer class="foot">رسائل المتابعة — أداة كتابة رسائل للبائعين. بتشتغل على جهازك من غير حساب. الرسائل قوالب: راجع أي سطر فيه وعد (استبدال/ترجيع/ميعاد) على سياستك قبل الإرسال.</footer>
 </div>
 </body>
 </html>

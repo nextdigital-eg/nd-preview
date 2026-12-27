@@ -50,6 +50,29 @@ section.sec h2{font-size:26px;margin:0 0 20px;letter-spacing:-.3px;text-align:ri
 .phone{background:var(--card);border-radius:26px;padding:9px;box-shadow:0 14px 34px rgba(28,26,23,.10);border:1px solid rgba(28,26,23,.06)}
 .phone img{width:100%;display:block;border-radius:19px}
 @media (max-width:900px){.heroGrid{grid-template-columns:1fr;gap:26px}.phone{max-width:330px;margin:0 auto}}
+
+.priceRow{display:flex;align-items:baseline;gap:12px;margin:0 0 20px;flex-wrap:wrap}
+.priceRow b{font-size:34px;font-weight:800;letter-spacing:-.5px}
+.priceRow span{color:var(--muted);font-size:14px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.cta.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.faq .row{padding:18px 0;border-top:1px solid rgba(28,26,23,.10)}
+.faq .row:first-child{border-top:0;padding-top:0}
+.faq .q{font-weight:700;font-size:16.5px;margin:0 0 6px}
+.faq .a{color:var(--muted);font-size:15px;margin:0;line-height:1.65}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cmp .col{background:var(--card);border-radius:14px;padding:18px 20px}
+.cmp .col.b{border:1.5px solid var(--accent)}
+.cmp h3{margin:0 0 14px;font-size:16px}
+.cmp .col.b h3{color:var(--accent)}
+.cmp ul{margin:0;padding:0;list-style:none}
+.cmp li{font-size:14.5px;color:var(--muted);margin:0 0 12px;line-height:1.55}
+.cmp li:last-child{margin-bottom:0}
+.cmp .col.b li{color:var(--ink)}
+.finalCta{margin-top:58px;background:var(--card);border-radius:18px;padding:30px 26px}
+.finalCta h2{margin:0 0 8px}
+.finalCta p{color:var(--muted);margin:0 0 20px;font-size:15.5px}
+@media (max-width:560px){.cmp{grid-template-columns:1fr}.priceRow b{font-size:28px}}
 footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
 .note{color:var(--muted);font-size:13.5px;margin:14px 0 0}
 
