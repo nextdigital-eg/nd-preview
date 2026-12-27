@@ -47,6 +47,11 @@ section.sec h2{font-size:26px;margin:0 0 20px;letter-spacing:-.3px;text-align:ri
 .card .n{grid-area:1/1;color:var(--num);font-weight:800;font-size:19px;line-height:1.2}
 .card .t{grid-area:1/2;font-weight:700;font-size:16.5px;line-height:1.35}
 .card .d{grid-area:2/1/3/3;color:var(--muted);font-size:13.5px;line-height:1.5;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.heroGrid{display:grid;grid-template-columns:1fr 330px;gap:44px;align-items:center}
+.heroText{min-width:0}
+.phone{background:var(--card);border-radius:26px;padding:9px;box-shadow:0 14px 34px rgba(28,26,23,.10);border:1px solid rgba(28,26,23,.06)}
+.phone img{width:100%;display:block;border-radius:19px}
+@media (max-width:900px){.heroGrid{grid-template-columns:1fr;gap:26px}.phone{max-width:330px;margin:0 auto}}
 footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
 .note{color:var(--muted);font-size:13.5px;margin:14px 0 0}
 </style>
@@ -55,10 +60,15 @@ footer.foot{margin-top:58px;color:var(--muted);font-size:13px}
 <div class="page">
   <header class="bar"><div class="brand"><a href="./">دفتر</a> · معاينة</div></header>
   <div class="hero">
-    <h1>السنتر كله في شاشة واحدة</h1>
-    <p class="lead">الحضور والفلوس وتقارير أولياء الأمور في مكان واحد، وبيشتغل من غير نت.</p>
-    <div class="chips"><div class="chip"><b>٤</b><span>أدوات</span></div><div class="chip"><b>١٤</b><span>يوم تجربة</span></div><div class="chip"><b>٢٠</b><span>طالب مجانًا</span></div></div>
-    <a class="cta" href="https://wa.me/201041665487">اطلب الديمو على واتساب</a>
+   <div class="heroGrid">
+    <div class="heroText">
+      <h1>السنتر كله في شاشة واحدة</h1>
+      <p class="lead">الحضور والفلوس وتقارير أولياء الأمور في مكان واحد، وبيشتغل من غير نت.</p>
+      <div class="chips"><div class="chip"><b>٤</b><span>أدوات</span></div><div class="chip"><b>١٤</b><span>يوم تجربة</span></div><div class="chip"><b>٢٠</b><span>طالب مجانًا</span></div></div>
+      <a class="cta" href="https://wa.me/201041665487">اطلب الديمو على واتساب</a>
+    </div>
+    <div class="phone"><img src="shots/daftar.png" alt="لقطة من التطبيق"></div>
+   </div>
   </div>
   <section class="sec"><h2>المشكلة</h2><div class="cards"><div class="card"><div class="n">1</div><div class="t">الحضور في كشكول</div><div class="d">كل مدرس بيكتب بطريقته</div></div><div class="card"><div class="n">2</div><div class="t">٢٠ ولي أمر بيسألوا</div><div class="d">نفس الرد عشرين مرة</div></div><div class="card"><div class="n">3</div><div class="t">الفلوس آخر الشهر</div><div class="d">مش عارف مين متأخر</div></div><div class="card"><div class="n">4</div><div class="t">مفيش صورة كاملة</div><div class="d">مين غايب ومين هيسيب السنتر</div></div></div></section><section class="sec"><h2>الحل</h2><div class="cards"><div class="card"><div class="n">حضور</div><div class="t">مسح كارت أو دوسة</div><div class="d">ح/غ/ت/ع لكل المجموعة</div></div><div class="card"><div class="n">أولياء الأمور</div><div class="t">تقرير على واتساب</div><div class="d">لينك لكل طالب</div></div><div class="card"><div class="n">فلوس</div><div class="t">متوقع ومحصّل ومتأخر</div><div class="d">الخزنة والمصاريف معاهم</div></div><div class="card"><div class="n">تقارير</div><div class="t">أسبوعك في شاشة</div><div class="d">مين محتاج متابعة</div></div></div></section><section class="sec"><h2>كل حاجة</h2><div class="cards"><div class="card"><div class="n">١</div><div class="t">المجموعات والمواعيد</div><div class="d">كل مجموعة بمواعيدها وطلابها</div></div><div class="card"><div class="n">٢</div><div class="t">الدرجات والتقييمات</div><div class="d">درجات كل طالب في مكان واحد</div></div><div class="card"><div class="n">٣</div><div class="t">بوابة ولي الأمر</div><div class="d">بيشوف ابنه بس</div></div><div class="card"><div class="n">٤</div><div class="t">الحملات والرسائل</div><div class="d">رسائل جاهزة لكل طالب</div></div><div class="card"><div class="n">٥</div><div class="t">«مين هيسيبك»</div><div class="d">غياب متكرر أو فلوس متأخرة</div></div><div class="card"><div class="n">٦</div><div class="t">نسخة احتياطية وإكسل</div><div class="d">نسخة مشفّرة وتصدير CSV</div></div></div></section><section class="sec"><h2>الباقات</h2><div class="cards three"><div class="card"><div class="n">٢٠</div><div class="t">طالب مجانًا</div><div class="d">من غير كارت، ولا مدة محددة</div></div><div class="card"><div class="n">١٧٩ ج.م</div><div class="t">أساسية</div><div class="d">طلاب غير محدود وكل التقارير</div></div><div class="card"><div class="n">٣٤٩ ج.م</div><div class="t">متقدمة</div><div class="d">فروع وصلاحيات</div></div></div></section>
   <footer class="foot">معاينة تصميم — الصفحة اللايف زي ما هي. الأسعار والباقات من الصفحة الأصلية.</footer>
